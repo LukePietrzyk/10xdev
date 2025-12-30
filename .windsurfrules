@@ -1,0 +1,26 @@
+# Windsurf AI Configuration
+
+This is a 10xdev project using Astro, React, TypeScript, and Tailwind CSS.
+
+## Tech Stack
+
+- Astro v5.5.5
+- React v19.0.0
+- TypeScript v5
+- Tailwind CSS v4.0.17
+
+## Project Structure
+
+- `src/layouts/` - Astro layouts
+- `src/pages/` - Astro pages
+- `src/components/` - React and Astro components
+- `src/assets/` - Static assets
+- `public/` - Public files
+
+## Guidelines
+
+- Use Astro for pages and layouts
+- Use React for interactive components
+- Follow TypeScript best practices
+- Use Tailwind CSS for styling
+- Write accessible code

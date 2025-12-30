@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* Custom global styles */
+:root {
+  --color-primary: #3b82f6;
+  --color-secondary: #8b5cf6;
+}
+
+body {
+  @apply bg-white text-gray-900;
+}
+

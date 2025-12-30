@@ -1,0 +1,13 @@
+# Astro Development Guidelines
+
+## Project Structure
+- Use Astro for pages and layouts
+- Use React for interactive components
+- Keep components in `src/components/`
+- Use TypeScript for type safety
+
+## Best Practices
+- Prefer Astro components for static content
+- Use React components for interactivity
+- Follow Astro's component islands architecture
+- Optimize images and assets

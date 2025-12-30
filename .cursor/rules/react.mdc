@@ -1,0 +1,13 @@
+# React Development Guidelines
+
+## Component Guidelines
+- Use functional components with hooks
+- Prefer TypeScript for type safety
+- Use Tailwind CSS for styling
+- Keep components small and focused
+
+## Best Practices
+- Use React hooks appropriately
+- Avoid prop drilling - use context if needed
+- Follow React best practices for performance
+- Write accessible components
